@@ -13,4 +13,3 @@ build/
 # Claude Code
 .claude/
 .claude_history
-config.bat
